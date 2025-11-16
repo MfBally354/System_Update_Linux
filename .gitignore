@@ -1,0 +1,13 @@
+# File konfigurasi yang berisi API key (JANGAN DI-COMMIT!)
+.supdate_config
+*_config
+*.key
+*.secret
+
+# Log files
+*.log
+
+# Backup files
+*~
+*.bak
+*.swp

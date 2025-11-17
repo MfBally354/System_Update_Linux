@@ -72,7 +72,7 @@ supdate
 ## 🆔 Cara Mendapatkan Chat ID
 
 1. Buka [@userinfobot](https://t.me/userinfobot) di Telegram
-2. Start bot dan dapatkan Chat ID kamu
+2. Start bot, salin, dan dapatkan Chat ID kamu
 
 ## 📊 Log File
 
